@@ -1,10 +1,11 @@
 {
-  "_note": "Discount codes the Android app accepts (Google Play can't check codes itself). Keep in step with the App Store offer codes. owner = \u00a377 first year, affiliate = \u00a388 first year, review = free 30-day Studio access for Google Play reviewers only (remove or change it to switch off).",
-  "owner": [
-    "BODYRELIGION"
-  ],
+  "_note": "Discount codes the Android app accepts (Google Play can't check codes itself). Only fingerprints are kept here, never the codes: add one with  python3 tools/code-hash.py CODE  and paste the result into the right list. owner = £77 first year, affiliate = £88 first year, review = free 30-day Studio access for Google Play reviewers only. The plain 'review' list is only for build 128 (Google's first review) and is removed once Google approves.",
+  "hashed": {
+    "owner": ["aa79f6b2af4e587b0baf650789745a86f010e9744659d6355cef89fc3225de80"],
+    "affiliate": [],
+    "review": ["fbdb19ee37faf67381c3b335ee17d0d606260ce5a0065e3313bc7cdeff87b80a"]
+  },
+  "owner": [],
   "affiliate": [],
-  "review": [
-    "PLAYREVIEWW7ZM9A"
-  ]
+  "review": ["PLAYREVIEWW7ZM9A"]
 }
